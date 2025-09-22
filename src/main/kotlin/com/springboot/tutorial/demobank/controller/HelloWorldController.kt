@@ -9,5 +9,5 @@ import org.springframework.web.bind.annotation.RestController
 class HelloWorldController {
 
     @GetMapping("springboot")
-    fun helloworld() : String = "Hello to the Spring boot world"
+    fun helloworld() : String = "Hello to the Spring boot world, it is awesome"
 }
